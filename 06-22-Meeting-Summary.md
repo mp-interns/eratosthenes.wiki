@@ -9,7 +9,7 @@ In the case of the water-splitting paper, the analogue to this module would be t
 This involves the 'labeling' of each candidate compound, and should reflect the structure in some way such that offspring generation/mutations are both physical and easily expressed. 
 
 ##### 3) Build a functioning algorithm
-It seems we'll be starting with a genetic algorithm (likely inspired by Anubhav's modified pyevolve GA), with the prospect of other interpolation or proprietary techniques later on. 
+It seems we'll be starting with a genetic algorithm (likely inspired by Anubhav's modified pyevolve GA), with the prospect of other interpolation/commercial techniques later on. 
 
 #### Upcoming
 Meeting on Friday 06/26
