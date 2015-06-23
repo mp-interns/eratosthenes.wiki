@@ -5,11 +5,19 @@ Apply GAs (with a given objective function), and subsequently other algorithms, 
 ##### 1) Define the desired behavior of a compound, and the constraint metrics that will be used to express it. 
 In the case of the water-splitting paper, the analogue to this module would be the particular band gap and band edge values characteristic of a desirable water-splitting compound. For the elastic constants, these constraints could pertain to something like a bulk modulus range of interest, or an element of the stiffness tensor. 
 
+_Ideas_: Poisson ratio, bulk/shear modulus, 
+
+
 ##### 2) Parameterize the search space candidates
 This involves the 'labeling' of each candidate compound, and should reflect the structure in some way such that offspring generation/mutations are both physical and easily expressed. 
 
+_Ideas_: Space group, volume per atom(s), 
+
+
 ##### 3) Build a functioning algorithm
 It seems we'll be starting with a genetic algorithm (likely inspired by Anubhav's modified pyevolve GA), with the prospect of other interpolation/commercial techniques later on. 
+
+_Ideas_:
 
 #### Collaborative workflow
 
