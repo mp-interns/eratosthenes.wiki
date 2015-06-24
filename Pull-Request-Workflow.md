@@ -1,7 +1,7 @@
 This is a temporary command set that I'm posting (mostly for my own reference), as I am still learning Github. It looks terrible, sorry. 
 
-
- 500  mv ga_ex.py powder_ex.py
+```
+  500  mv ga_ex.py powder_ex.py 
   501  ls
   502  cd Desktop/
   503  ls
@@ -89,4 +89,4 @@ This is a temporary command set that I'm posting (mostly for my own reference), 
   585  git log
   586  git push 
   587  history
-
+```
