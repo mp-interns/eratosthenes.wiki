@@ -9,11 +9,12 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 - Get pymongo
 
 ##### _simple_ga.py_
-- Starting at line 16, change all instances of ga_optimization_ternary.<...> to just <...>
+- Change all instances of ga_optimization_ternary.<...> to just <...>; line 16 and onward
+- Change the ga.evolve(arg1, arg2) to only have ga.evolve(arg1); line 218
 
 ##### _database.py_
 - Change the localhost connection from 12345 to 27017, starting at line 41
-- Switch all instances of pymongo.Connection() to pymongo.MongoClient(), lines 41 and 59
+- Switch all instances of pymongo.Connection() to pymongo.MongoClient(); lines 41 and 59
 
 #### Current errors
 - <s>AttributeError: 'module' object has no attribute 'connection'</s>
