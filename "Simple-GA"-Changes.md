@@ -13,7 +13,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 - Change the ga.evolve(arg1, arg2) to only have ga.evolve(arg1); line 218
 
 ##### _database.py_
-- Change the localhost connection from 12345 to 27017, starting at line 41
+- Change the localhost connection from 12345 to 27017; line 41
 - Switch all instances of pymongo.Connection() to pymongo.MongoClient(); lines 41 and 59
 
 #### Current errors
