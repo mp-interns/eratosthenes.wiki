@@ -5,7 +5,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 ##### General
 - Get pymatgen
 - Get pyevolve
-- Get mongo(db)
+- Get mongo(db) (possibly version 2.6.x)
 - Get pymongo
 
 ##### _simple_ga.py_
