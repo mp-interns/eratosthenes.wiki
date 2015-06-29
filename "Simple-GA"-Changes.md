@@ -19,6 +19,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 #### Current errors
 - <s>AttributeError: 'module' object has no attribute 'connection'</s>
 - TypeError: evolve() got an unexpected keyword argument 'initial_list'
+- AttributeError: 'NoneType' object has no attribute 'crossover'
 
 
 
