@@ -5,7 +5,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 ##### General
 - Get pymatgen
 - Get pyevolve
-- Get mongo(db) (possibly version 2.6.x)
+- Get mongo(db)
 - Get pymongo
 
 ##### _simple_ga.py_
@@ -13,6 +13,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 
 ##### _database.py_
 - Change the localhost connection from 12345 to 27017, starting at line 41
+- Switch all instances of pymongo.Connection() to pymongo.MongoClient(), lines 41 and 59
 
 #### Current errors
 - AttributeError: 'module' object has no attribute 'connection'
