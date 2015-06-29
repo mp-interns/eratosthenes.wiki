@@ -16,7 +16,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 - Switch all instances of pymongo.Connection() to pymongo.MongoClient(), lines 41 and 59
 
 #### Current errors
-- AttributeError: 'module' object has no attribute 'connection'
+- <s>AttributeError: 'module' object has no attribute 'connection'</s>
 - TypeError: evolve() got an unexpected keyword argument 'initial_list'
 
 
