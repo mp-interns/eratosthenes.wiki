@@ -1,3 +1,31 @@
+### Simple GA code
+
+This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "simple_ga.py" code to get it running properly on python 2.7.5. When successful this will be pushed up, but in the meantime this wiki section is simply a reference
+
+##### General
+- Get pymatgen
+- Get pyevolve
+- Get mongo(db)
+- Get pymongo
+
+##### _simple_ga.py_
+- Starting at line 16, change all instances of ga_optimization_ternary.<...> to just <...>
+
+##### _database.py_
+- Change the localhost connection from 12345 to 27017, starting at line 41
+
+#### Current errors
+- AttributeError: 'module' object has no attribute 'connection'
+- TypeError: evolve() got an unexpected keyword argument 'initial_list'
+
+
+
+
+
+
+
+### Github workflow
+
 This is a temporary command set that I'm posting (mostly for my own reference), as I am still learning Github. It looks terrible, sorry. 
 
 ```
