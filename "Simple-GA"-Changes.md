@@ -11,6 +11,7 @@ This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "s
 ##### _initialize_db.py_
 - Change local path to wherever _ivano_perovskite_data_ is; lines 40, 95
 - Switch all instances of pymongo.Connection() to pymongo.MongoClient(); line 20
+- Run
 
 ##### _simple_ga.py_
 - Change all instances of ga_optimization_ternary.<...> to just <...>; line 16 and onward
