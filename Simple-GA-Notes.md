@@ -52,6 +52,7 @@ in simple_ga.py unless otherwise specified
        b. set crossover, mutator, evaluator, initializator
        c. set selector, termination criteria, pop size, generations with GSimpleGA from pyevolve
     6. evolve() (pyevolve — GSimpleGA.py)
+       a. loop over evolutionary algorithm
 
 
 
