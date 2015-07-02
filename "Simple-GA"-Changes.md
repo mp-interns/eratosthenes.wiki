@@ -1,6 +1,6 @@
 ### Simple GA code
 
-This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "simple_ga.py" code to get it running properly on python 2.7.5. When successful this will be pushed up, but in the meantime this wiki section is simply a reference
+This is a list of (somewhat ongoing) changes we have had to make to Anubhav's "simple_ga.py" code to get it running properly on python 2.7.5 (without a virtualenv that considers the changes Donny made!). This wiki section is simply a reference and the changes should NOT be made if a virtualenv is established using <a href="https://github.com/mp-interns/ga_optimization_ternary">these</a> steps.
 
 ##### General
 - Get pymatgen
