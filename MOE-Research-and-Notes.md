@@ -11,7 +11,7 @@ argmaxx⃗ ∈ℝd f(x⃗ )f:ℝd→ℝ
 The objective function is considered a black box (http://en.wikipedia.org/wiki/Black_box) function. We require no internal knowledge or access to the function. In fact it can potentially be non-convex, non-differentiable or non-continuous. Furthermore, we assume that evaluating the function, f, is expensive and we need to find the best set of parameters/inputs x⃗  with as few function evaluations as possible.
 - this seems like it is the computation of the elastic tensor/bulk modulus/poisson's ratio/etc itself
 
-##Install 
+###Install 
 ---
 1. Get <a href="https://www.virtualbox.org/wiki/Downloads">virtualbox</a>
 2. Get docker and supporting packages:
