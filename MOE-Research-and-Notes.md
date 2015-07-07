@@ -21,10 +21,14 @@ The objective function is considered a black box (http://en.wikipedia.org/wiki/B
 ###Install 
 ---
 1. Follow the 'Installation" <a href="https://docs.docker.com/installation/mac/">steps</a> and download the b2d package  
-2. Launch boot2docker from your applications  
-3. Follow the <a href="http://yelp.github.io/MOE/install.html">install</a> steps from the _git clone ..._ code block     
-4. The final command _docker run -p ..._ will hang in the command prompt. When it does, wait a few minutes and then terminate the process with _Ctrl + c_. You should get an output that says "Congratulations! MOE is now running" etc.
-5. Run the _docker run -p ..._ command again and let the window hang. Meanwhile, open a new b2d terminal from your Applications. Perform the command _docker ip_ and copy the address. With both b2d windows running, open your browser and go to http://docker_ip_address:6543
+2. Launch boot2docker from your applications (or follow the "command line" instructions at the above link).
+3. Follow the <a href="http://yelp.github.io/MOE/install.html">install</a> steps from the _git clone ..._ code block, replacing the final command with
+
+        docker run -d -p 6543:6543 --name mymoe moe_container
+
+    (`-d` to detach and have the process run in the background, `--name` to give your instance a name so you can e.g. `docker stop mymoe`)
+
+4. Now `open http://$(boot2docker ip):6543` (uses `boot2docker ip` to get the IP address and opens the app in your browser).
 
 
 Notes taken from http://yelp.github.io/MOE/objective_functions.html
