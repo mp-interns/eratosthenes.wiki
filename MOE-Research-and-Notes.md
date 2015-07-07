@@ -1,3 +1,10 @@
+###MOE Workflow
+
+    1 Build Gaussian Process (GP) with points sampled so far
+    2 Optimize covariance hyperparameters of GP
+    3 Find points of highest Expected Improvement (EI)
+    4 Return optimal next best points to sample
+
 ###Inputs
 
 The input to MOE is some set of historical parameters sampled {x⃗ 1,…,x⃗ n} and their associated function valuations {f(x⃗ 1),…,f(x⃗ n)}. The evaluations may require A/B testing, an map reduce job or some other expensive or time consuming process. MOE will never need to evaluate f, it only takes the outputs you provide and suggests new optimal inputs to test/evaluate.
