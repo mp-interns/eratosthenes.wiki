@@ -13,22 +13,7 @@ The objective function is considered a black box (http://en.wikipedia.org/wiki/B
 
 ###Install 
 ---
-1. Get <a href="https://www.virtualbox.org/wiki/Downloads">virtualbox</a>
-2. Get docker and supporting packages:
-
-     `$ brew update`
-
-     `$ brew install docker`
-
-     `$ brew install boot2docker`
-
-3. Initialize boot2docker and start in vm
-
-    `$ boot2docker init`
-
-    `$ boot2docker up`
-
-4. Copy export variable(s) into bash profile
+https://docs.docker.com/installation/mac/
 
 
 Notes taken from http://yelp.github.io/MOE/objective_functions.html, http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide
