@@ -1,8 +1,8 @@
-##Inputs
+###Inputs
 
 The input to MOE is some set of historical parameters sampled {x⃗ 1,…,x⃗ n} and their associated function valuations {f(x⃗ 1),…,f(x⃗ n)}. The evaluations may require A/B testing, an map reduce job or some other expensive or time consuming process. MOE will never need to evaluate f, it only takes the outputs you provide and suggests new optimal inputs to test/evaluate.
 
-##Objective Function
+###Objective Function
 
 The objective function is the function f that we are trying to minimize/maximize over some set of Parameters.
 
