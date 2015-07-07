@@ -17,7 +17,7 @@ The objective function is considered a black box (http://en.wikipedia.org/wiki/B
 2. Launch boot2docker from your applications  
 3. Follow the <a href="http://yelp.github.io/MOE/install.html">install</a> steps from the _git clone ..._ code block     
 4. The final command _docker run -p ..._ will hang in the command prompt. When it does, wait a few minutes and then terminate the process with _Ctrl + c_. You should get an output that says "Congratulations! MOE is now running" etc.
-5. Run the _docker run -p ..._ command again and let the window hang. Meanwhile, open a new b2d terminal from your Applications. Perform the command _docker ip_ and copy the address. With both b2d windows running, open your browser and go to http://(docker_ip_address):6543
+5. Run the _docker run -p ..._ command again and let the window hang. Meanwhile, open a new b2d terminal from your Applications. Perform the command _docker ip_ and copy the address. With both b2d windows running, open your browser and go to http://docker_ip_address:6543
 
 
 Notes taken from http://yelp.github.io/MOE/objective_functions.html, http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide
