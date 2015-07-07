@@ -13,7 +13,11 @@ The objective function is considered a black box (http://en.wikipedia.org/wiki/B
 
 ###Install 
 ---
-https://docs.docker.com/installation/mac/
+1. Follow the 'Installation" <a href="https://docs.docker.com/installation/mac/">steps</a> and download the b2d package  
+2. Launch boot2docker from your applications  
+3. Follow the <a href="http://yelp.github.io/MOE/install.html">install</a> steps from the _git clone ..._ code block     
+4. The final command _docker run -p ..._ will hang in the command prompt. When it does, wait a few minutes and then terminate the process with _Ctrl + c_. You should get an output that says _Congratulations! MOE is now running. etc._  
+5. Run the _docker run -p ..._ command again and let the window hang. Meanwhile, open a new b2d terminal from your Applications. Perform the command _docker ip_ and copy the address. With both b2d windows running, open your browser and go to http://<docker_ip_address>:6543
 
 
 Notes taken from http://yelp.github.io/MOE/objective_functions.html, http://viget.com/extend/how-to-use-docker-on-os-x-the-missing-guide
