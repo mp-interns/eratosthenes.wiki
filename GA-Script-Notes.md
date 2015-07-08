@@ -1,5 +1,27 @@
 ### Results
-Below is a sample set of results that were obtained from the _simple_ga.py_ script using 5 iterations. 
+Below is a sample set of results that were obtained from the _simple_ga.py_ script using 5 iterations. Preceding these results, are the water splitting solutions obtained from the paper. 
+
+**Paper's Solutions**   
+LiVo3  
+NaSbO3  
+MgTaO2N  
+CaGeO3  
+CaSnO3  
+CaTaO2N  
+SrGeO3  
+SrSnO3  
+SrTaO2N  
+YTaON2   
+AgNbO3  
+SnTiO3  
+CsNbO3  
+BaGaO2F  
+BaInO2F  
+BaSnO3  
+BaTaO2N  
+LaTiO2N  
+LaTaON2  
+PbGaO2F   
 
 **Iteration 1**  
         "CaGeO3" : 713,  
