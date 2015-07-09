@@ -40,3 +40,8 @@ Notes taken from http://yelp.github.io/MOE/objective_functions.html
 
     (This adds 'localhost' to the list of known hosts. If the connection is refused, allow "Remote Login" from within the "Sharing" section of System Preferences)
 
+2. Now you can run example files with Python or iPython with a command like
+
+        ipython example_file_name.py
+
+    (replacing 'example_file_name' with the actual name)
