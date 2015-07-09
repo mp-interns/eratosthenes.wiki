@@ -18,6 +18,9 @@ argmaxx⃗ ∈ℝd f(x⃗ )f:ℝd→ℝ
 The objective function is considered a black box (http://en.wikipedia.org/wiki/Black_box) function. We require no internal knowledge or access to the function. In fact it can potentially be non-convex, non-differentiable or non-continuous. Furthermore, we assume that evaluating the function, f, is expensive and we need to find the best set of parameters/inputs x⃗  with as few function evaluations as possible.
 - this seems like it is the computation of the elastic tensor/bulk modulus/poisson's ratio/etc itself
 
+
+Notes taken from http://yelp.github.io/MOE/objective_functions.html
+
 ###Install 
 ---
 1. Follow the 'Installation" <a href="https://docs.docker.com/installation/mac/">steps</a> and download the b2d package  
@@ -30,5 +33,10 @@ The objective function is considered a black box (http://en.wikipedia.org/wiki/B
 
 4. Now `open http://$(boot2docker ip):6543` (uses `boot2docker ip` to get the IP address and opens the app in your browser).
 
+### Running MOE
+1. In your Boot2Docker command line window, run
 
-Notes taken from http://yelp.github.io/MOE/objective_functions.html
+        ssh -f -N -L 6543:$(boot2docker ip):6543 localhost
+
+    (This adds 'localhost' to the list of known hosts. If the connection is refused, allow "Remote Login" from within the "Sharing" section of System Preferences)
+
