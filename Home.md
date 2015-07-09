@@ -1,1 +1,1 @@
-Welcome to the eratosthenes wiki! We're here to have fun.
+Welcome to the eratosthenes wiki!
