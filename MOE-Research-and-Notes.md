@@ -33,6 +33,10 @@ Notes taken from http://yelp.github.io/MOE/objective_functions.html
 
 4. Now `open http://$(boot2docker ip):6543` (uses `boot2docker ip` to get the IP address and opens the app in your browser).
 
+5. Remember to put the following line in your .bash_profile to ensure all modules can be found:
+
+        export PYTHONPATH="***insert pwd here***:$PYTHONPATH"
+
 ### Running MOE
 1. In your Boot2Docker command line window, run
 
